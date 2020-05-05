@@ -2,8 +2,8 @@
 Contributors: dnesscarkey
 Tags: mobile theme, mobile theme switcher, mobile browser detect, mobile detect, theme redirection based on mobile device, mobile detect, user agent detect, mobile user agent
 Requires at least: 3.0.
-Tested up to: 4.5.3
-Stable tag: 2.0
+Tested up to: 5.4.1
+Stable tag: 3.0
 
 This Plugin detects mobile browser and display the theme as the setting done from admin. Usefull for switch to Mobile Theme. 
 
@@ -31,7 +31,7 @@ Any Mobile Theme Switcher Pro Features
 * Better Mobile Detection.
 * Click To Call to phone numbers.
 
-Click <a href="http://goo.gl/j1a2w" title="Any Mobile Theme Switcher Pro" target="_blank">here</a> for details about Any Mobile Theme Swticher Pro
+Click <a href="https://dineshkarki.com.np/any-mobile-theme-switcher/buy-pro-version" title="Any Mobile Theme Switcher Pro" target="_blank">here</a> for details about Any Mobile Theme Swticher Pro
 
 Please visit our own <a href="http://dineshkarki.com.np/forums/forum/mobile-theme-switcher" target="_blank">support forum</a> for any issues. We don't respond support ticket created here. 
 
@@ -60,13 +60,20 @@ No, this is just a theme switcher plugin and we don't include any mobile theme l
 
 = Does it works with W3 Total Cache ? =
 
-Yes, the pro version works with W3 Total Cache. Click <a href="http://goo.gl/j1a2w" title="Any Mobile Theme Switcher Pro" target="_blank">here</a> for details.
+Yes, the pro version works with W3 Total Cache. Click <a href="https://dineshkarki.com.np/any-mobile-theme-switcher-and-w3-total-cache-setup.html" title="Any Mobile Theme Switcher Pro" target="_blank">here</a> for details.
 
 == Screenshots ==
 
 1. Admin Setting For Mobile Theme selection repective to their platform.
 
 == Changelog ==
+
+= 3.0 =
+* Tested with 5.4.1
+
+= 2.1 =
+* Tested with 4.7
+
 = 2.0 =
 * Tested with 4.5.3
 
