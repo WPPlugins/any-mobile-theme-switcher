@@ -1,9 +1,9 @@
 === Any Mobile Theme Switcher ===
 Contributors: dnesscarkey
 Tags: mobile theme, mobile theme switcher, mobile browser detect, mobile detect, theme redirection based on mobile device, mobile detect, user agent detect, mobile user agent
-Requires at least: 3.0.
-Tested up to: 5.4.1
-Stable tag: 3.0
+Requires at least: 3.0
+Tested up to: 6.4.1
+Stable tag: 3.1
 
 This Plugin detects mobile browser and display the theme as the setting done from admin. Usefull for switch to Mobile Theme. 
 
@@ -38,6 +38,16 @@ Please visit our own <a href="http://dineshkarki.com.np/forums/forum/mobile-them
 <strong>Installation Video (Thanks to Scott Wiseman)</strong>
 [youtube http://www.youtube.com/watch?v=OqXhTW9FpRI]
 
+<strong>Our Other Plugins</strong>
+
+* <a target="_blank" href="https://wordpress.org/plugins/use-any-font">Use Any Font</a>
+* <a target="_blank" href="https://wordpress.org/plugins/honeypot/">WP Armour Anti Spam Plugin</a>
+* <a target="_blank" href="https://dineshkarki.com.np/jquery-validation-for-gravity-forms">jQuery Validation for Gravity Forms</a>
+* <a target="_blank" href="https://wordpress.org/plugins/jquery-validation-for-contact-form-7/">jQuery Validation For Contact Form 7</a>
+* <a target="_blank" href="https://wordpress.org/plugins/block-specific-plugin-updates/">Block Specific Plugin Updates</a>
+* <a target="_blank" href="https://wordpress.org/plugins/featured-image-in-rss-feed/">Featured Image In RSS Feed</a>
+* <a target="_blank" href="https://wordpress.org/plugins/add-tags-and-category-to-page/">Add Tags And Category To Page</a>
+
 == Installation ==
 
 1. Upload the plugin any-mobile-theme-switcher files to the `/wp-content/plugins/` directory
@@ -67,6 +77,9 @@ Yes, the pro version works with W3 Total Cache. Click <a href="https://dineshkar
 1. Admin Setting For Mobile Theme selection repective to their platform.
 
 == Changelog ==
+
+= 3.1 =
+* Tested with 5.8.2
 
 = 3.0 =
 * Tested with 5.4.1

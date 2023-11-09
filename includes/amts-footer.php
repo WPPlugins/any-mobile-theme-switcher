@@ -61,15 +61,13 @@
                 <tr>
                 	<td>
                     	<ol>
-                        	<li><a href="http://wordpress.org/extend/plugins/use-any-font/" target="_blank">Use Any Font</a></li>
-                            <li><a href="https://wordpress.org/plugins/wp-masonry-layout/" target="_blank">Masonry Layout (Pinterest Like Grid)</a></li>    
-                            <li><a href="https://wordpress.org/plugins/email-checker/" target="_blank">Deliverability Email Validation</a></li>                            
-							<li><a href="http://dineshkarki.com.np/jquery-validation-for-contact-form-7" target="_blank">Jquery Validation For Contact Form 7</a></li>
-                            <li><a href="http://wordpress.org/extend/plugins/add-tags-and-category-to-page/" target="_blank">Add Tags And Category To Page</a></li>
-                            <li><a href="http://wordpress.org/extend/plugins/block-specific-plugin-updates/" target="_blank">Block Specific Plugin Updates</a></li>
-                            <li><a href="http://wordpress.org/extend/plugins/featured-image-in-rss-feed/" target="_blank">Featured Image In RSS Feed</a></li>
-                            <li><a href="http://wordpress.org/extend/plugins/remove-admin-bar-for-client/" target="_blank">Remove Admin Bar</a></li>
-                            <li><a href="http://wordpress.org/extend/plugins/html-in-category-and-pages/" target="_blank">.html in category and page url</a></li>
+                        	<li><a target="_blank" href="https://wordpress.org/plugins/use-any-font">Use Any Font</a></li>
+                            <li><a target="_blank" href="https://wordpress.org/plugins/honeypot/">WP Armour Anti Spam Plugin</a></li>
+                            <li><a target="_blank" href="https://dineshkarki.com.np/jquery-validation-for-gravity-forms">jQuery Validation for Gravity Forms</a></li>
+                            <li><a target="_blank" href="https://wordpress.org/plugins/jquery-validation-for-contact-form-7/">jQuery Validation For Contact Form 7</a></li>
+                            <li><a target="_blank" href="https://wordpress.org/plugins/block-specific-plugin-updates/">Block Specific Plugin Updates</a></li>
+                            <li><a target="_blank" href="https://wordpress.org/plugins/featured-image-in-rss-feed/">Featured Image In RSS Feed</a></li>
+                            <li><a target="_blank" href="https://wordpress.org/plugins/add-tags-and-category-to-page/">Add Tags And Category To Page</a></li>
                         </ol>
                     </td>
                 </tr>
