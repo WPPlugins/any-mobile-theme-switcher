@@ -2,8 +2,8 @@
 Contributors: dnesscarkey
 Tags: mobile theme, mobile theme switcher, mobile browser detect, mobile detect, theme redirection based on mobile device, mobile detect, user agent detect, mobile user agent
 Requires at least: 3.0
-Tested up to: 6.4.1
-Stable tag: 3.1
+Tested up to: 6.6.1
+Stable tag: 3.2
 
 This Plugin detects mobile browser and display the theme as the setting done from admin. Usefull for switch to Mobile Theme. 
 
@@ -77,6 +77,9 @@ Yes, the pro version works with W3 Total Cache. Click <a href="https://dineshkar
 1. Admin Setting For Mobile Theme selection repective to their platform.
 
 == Changelog ==
+
+= 3.2 =
+* Mobile Theme Error fix for 6.4. Thanks Joe McGill ( https://gist.github.com/joemcgill )
 
 = 3.1 =
 * Tested with 5.8.2

@@ -66,8 +66,7 @@
                             <li><a target="_blank" href="https://dineshkarki.com.np/jquery-validation-for-gravity-forms">jQuery Validation for Gravity Forms</a></li>
                             <li><a target="_blank" href="https://wordpress.org/plugins/jquery-validation-for-contact-form-7/">jQuery Validation For Contact Form 7</a></li>
                             <li><a target="_blank" href="https://wordpress.org/plugins/block-specific-plugin-updates/">Block Specific Plugin Updates</a></li>
-                            <li><a target="_blank" href="https://wordpress.org/plugins/featured-image-in-rss-feed/">Featured Image In RSS Feed</a></li>
-                            <li><a target="_blank" href="https://wordpress.org/plugins/add-tags-and-category-to-page/">Add Tags And Category To Page</a></li>
+                            
                         </ol>
                     </td>
                 </tr>

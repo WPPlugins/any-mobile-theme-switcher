@@ -4,17 +4,27 @@ Plugin Name: Any Mobile Theme Switcher
 Plugin URI: http://dineshkarki.com.np/any-mobile-theme-switcher
 Description: This plugin allow you to detect all mobile platform and switch the theme. Supports most of the mobile platform including iphone, ipad, ipod, windows mobile, parm os, blackberry, android, andriod tab.
 Author: Dinesh Karki
-Version: 3.1
+Version: 3.2
 Author URI: http://www.dineshkarki.com.np
 */
 
-/*  Copyright 2014  Dinesh Karki  (email : dnesskarki@gmail.com)*/
 
 $amts_mobile_browser 	= '';
 $amts_status 			= '';
 $amts_shown_theme 		= '';
 $amts_force_param 		= defined('AMTS_FORCE_FLAG')?AMTS_FORCE_FLAG:'am_force_theme_layout';
 
+//  Fix problems with theme directory memoization in WP 6.4.
+
+add_action( 'setup_theme', function () {
+	$GLOBALS['wp_template_path']   = null;
+	$GLOBALS['wp_stylesheet_path'] = null;
+});
+
+add_filter( 'stylesheet_directory', function ( $dir ) { return $dir; } );
+add_filter( 'template_directory', function ( $dir ) { return $dir; } );
+
+// EOF Fix | Fixes By Joe McGill ( https://gist.github.com/joemcgill )
 
 add_action('plugins_loaded', 'amts_start', 1);
 function amts_start(){
